@@ -1,0 +1,11 @@
+# Minimal dependencies for ML/DL practice notebooks in labs/
+datasets
+evaluate
+ipykernel
+jupyter
+matplotlib
+pandas
+scikit-learn
+sentence-transformers
+torch
+transformers
